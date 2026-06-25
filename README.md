@@ -552,7 +552,7 @@ Possible next phases include:
 
 ## Author
 
-**BSCL**
+**Soumya Kanti Jana**
 
 This project was created as a practical business analytics portfolio case study.
 
